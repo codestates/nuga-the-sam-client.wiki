@@ -20,4 +20,6 @@
       <li><a href="https://github.com/codestates/nuga-the-sam-client/wiki/API-Documents">API Documents</a></li>
     </ul>
   </li>
+<br/>
+<br/>
 
