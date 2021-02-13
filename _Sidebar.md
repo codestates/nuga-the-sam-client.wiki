@@ -1,4 +1,4 @@
-<ul>
+
 	<li>
 		<a href="https://github.com/codestates/nuga-the-sam-client/wiki">Home</a>
 	</li>
@@ -18,4 +18,4 @@
       
     </ul>
   </li>
-</ul>
+
