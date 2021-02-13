@@ -8,7 +8,7 @@
 		About Team
 		<ul>
 			<li><a href="https://github.com/codestates/nuga-the-sam-client/wiki/Worklog">Worklog</a></li>
-      <li><a href="">Team Rule</a></li>
+      <li><a href="https://github.com/codestates/nuga-the-sam-client/wiki/Team-Rule">Team Rule</a></li>
 		</ul>
 	</li>
 <br/>
