@@ -1,7 +1,9 @@
 <ul>
+<br/>
 	<li>
 		<a href="https://github.com/codestates/nuga-the-sam-client/wiki">Home</a>
 	</li>
+<br/>
 	<li>
 		About Team
 		<ul>
@@ -9,6 +11,7 @@
       <li><a href="">Team Rule</a></li>
 		</ul>
 	</li>
+<br/>
 	<li>Produce
     <ul>
       <li><a href="https://github.com/codestates/nuga-the-sam-client/wiki/Flow-Chart">Flow Chart</a></li>
