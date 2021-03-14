@@ -15,9 +15,9 @@
 
 - 컴포넌트명, 페이지명:  ex) User.js  / Login.js 
 
-- 프론트 엔드 커밋 로그 양식 : feature/component/login : add fix, feature/components/validate:
+- 프론트 엔드 커밋 로그 양식 : feature/component/login , add fix, feature/components/validate
 
-- 백 엔드 커밋 로그 양식 : feature/controller/login : 설명, feature/models/user : 설명
+- 백 엔드 커밋 로그 양식 : feature/controller/login , feature/models/user 
 
 - 브랜치명 : feature/폴더명/파일명
 
